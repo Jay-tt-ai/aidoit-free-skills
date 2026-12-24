@@ -1,0 +1,17 @@
+{
+  "name": "aidoit-free-skills",
+  "description": "Free AI skills for UK small businesses, from AI do it",
+  "owner": { "name": "AI do it", "email": "hello@aidoit.co.uk" },
+  "plugins": [
+    {
+      "name": "one-do-a-day",
+      "source": "./plugins/one-do-a-day",
+      "description": "A 12-week diary: one big goal, one small job a day."
+    },
+    {
+      "name": "aidoit-daily-report",
+      "source": "./plugins/aidoit-daily-report",
+      "description": "A one-minute morning report, set up around your business."
+    }
+  ]
+}

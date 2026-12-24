@@ -1,0 +1,18 @@
+{
+  "name": "aidoit-daily-report",
+  "displayName": "AI do it Daily Report",
+  "version": "1.0.0",
+  "description": "A one-minute morning report, set up around your business.",
+  "author": {
+    "name": "AI do it",
+    "email": "hello@aidoit.co.uk",
+    "url": "https://www.aidoit.co.uk"
+  },
+  "homepage": "https://www.aidoit.co.uk",
+  "license": "MIT",
+  "keywords": [
+    "small business",
+    "uk",
+    "productivity"
+  ]
+}

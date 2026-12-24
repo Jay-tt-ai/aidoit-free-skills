@@ -1,0 +1,24 @@
+name: Ask for a skill
+description: Tell us a job you'd like your AI assistant to do for you.
+title: "Skill idea: "
+body:
+  - type: markdown
+    attributes:
+      value: Anyone can read this, so leave out customers' names and private details.
+  - type: textarea
+    id: job
+    attributes:
+      label: What job would you like to hand over?
+      placeholder: Chasing quotes that have gone quiet.
+    validations:
+      required: true
+  - type: input
+    id: business
+    attributes:
+      label: What kind of business is it for?
+      placeholder: A two-person joinery firm.
+  - type: dropdown
+    id: assistant
+    attributes:
+      label: Which AI do you use most?
+      options: [Claude, ChatGPT, Gemini, Grok, Something else]
