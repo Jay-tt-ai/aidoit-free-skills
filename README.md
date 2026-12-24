@@ -4,7 +4,7 @@
 
 **Free, ready-made skills for Claude, ChatGPT, Gemini and Grok.** A skill is a set of plain-English instructions that teaches your AI assistant to do one job properly, such as writing a daily business report. Add it once, then ask for the job in a few words. You don't need to write code.
 
-Made by [AI do it](https://www.aidoit.co.uk), plain-English AI guides for UK small businesses.
+Made by [AI do it](https://www.aidoit.co.uk), plain-English AI guides for UK small businesses. On a phone, the [Free AI skills page](https://www.aidoit.co.uk/free-skills) is easier: you can copy a skill with one button.
 
 ## The skills
 
