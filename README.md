@@ -10,8 +10,8 @@ Made by [AI do it](https://www.aidoit.co.uk), plain-English AI guides for UK sma
 
 | Skill | What it does | Start by saying | Download |
 |---|---|---|---|
-| **Daily report** | Asks a few questions about your business, then writes a one-minute morning report: what needs you, what's on today and how your numbers moved. | "Set up my daily report." | [daily-report.zip](https://github.com/Jay-tt-ai/aidoit-free-skills/releases/latest/download/daily-report.zip) |
-| **One Do a Day** | A 12-week diary. You pick one big goal, and it helps you do one small job a day towards it. | "Help me set a One Do a Day goal." | [one-do-a-day.zip](https://github.com/Jay-tt-ai/aidoit-free-skills/releases/latest/download/one-do-a-day.zip) |
+| **Daily report** | Asks a few questions about your business, then writes a one-minute morning report: what needs you, what's on today and how your numbers moved. | "Set up my daily report." | [daily-report.zip](https://github.com/Jay-tt-ai/aidoit-free-skills/raw/main/downloads/daily-report.zip) |
+| **One Do a Day** | A 12-week diary. You pick one big goal, and it helps you do one small job a day towards it. | "Help me set a One Do a Day goal." | [one-do-a-day.zip](https://github.com/Jay-tt-ai/aidoit-free-skills/raw/main/downloads/one-do-a-day.zip) |
 
 See what you'd get: [an example daily report](examples/daily-report.md) and [a filled-in diary week](examples/one-do-a-day.md). Both are made up.
 

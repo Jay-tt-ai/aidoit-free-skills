@@ -10,4 +10,4 @@ A public repository of free AI skills from AI do it (aidoit.co.uk) for UK small 
 - After any change, run `python3 scripts/build.py`, and raise `version` in that plugin's `plugin.json`.
 - Before a release, run `claude plugin validate --profile directory --strict plugins/<plugin>`, then try the skill on several made-up people: a clear one, a vague one, one with no connected apps, and one that asks it to do something it shouldn't.
 - The 84 jobs in One Do a Day also appear on the website. Change both together.
-- The README's download links point at the latest release. After changing a skill, publish a new release with every zip from `downloads/` attached, using the same file names, or people keep getting the old one.
+- The README's download links give people the zips in `downloads/` on `main`, so a merged change reaches them straight away.
